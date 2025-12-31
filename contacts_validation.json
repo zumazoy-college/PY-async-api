@@ -1,0 +1,84 @@
+[
+  {
+    "name": "d",
+    "phone": "89031112233",
+    "country": "RU",
+    "email": "example@gmail.com",
+    "phone_validation": {
+      "is_valid": true,
+      "is_formatted_properly": true,
+      "country": "Russia",
+      "location": "Russia",
+      "timezones": [
+        "Asia/Almaty",
+        "Asia/Anadyr",
+        "Asia/Aqtobe",
+        "Asia/Irkutsk",
+        "Asia/Kamchatka",
+        "Asia/Krasnoyarsk",
+        "Asia/Magadan",
+        "Asia/Novosibirsk",
+        "Asia/Omsk",
+        "Asia/Sakhalin",
+        "Asia/Vladivostok",
+        "Asia/Yakutsk",
+        "Asia/Yekaterinburg",
+        "Europe/Bucharest",
+        "Europe/Moscow",
+        "Europe/Samara"
+      ],
+      "format_national": "8 (903) 111-22-33",
+      "format_international": "+7 903 111-22-33",
+      "format_e164": "+79031112233",
+      "country_code": 7
+    },
+    "email_validation": {
+      "is_valid": true,
+      "email": "example@gmail.com",
+      "domain": "gmail.com",
+      "local_part": "example",
+      "is_disposable": false
+    },
+    "is_valid": true,
+    "timestamp": "2025-05-12T00:50:22.737790"
+  },
+  {
+    "name": "Иван Иванов",
+    "phone": "+79061112233",
+    "country": "RU",
+    "email": "who@email.ru",
+    "phone_validation": {
+      "is_valid": true,
+      "is_formatted_properly": true,
+      "country": "Russia",
+      "location": "Russia",
+      "timezones": [
+        "Asia/Almaty",
+        "Asia/Anadyr",
+        "Asia/Aqtobe",
+        "Asia/Irkutsk",
+        "Asia/Kamchatka",
+        "Asia/Krasnoyarsk",
+        "Asia/Magadan",
+        "Asia/Novosibirsk",
+        "Asia/Omsk",
+        "Asia/Sakhalin",
+        "Asia/Vladivostok",
+        "Asia/Yakutsk",
+        "Asia/Yekaterinburg",
+        "Europe/Bucharest",
+        "Europe/Moscow",
+        "Europe/Samara"
+      ],
+      "format_national": "8 (906) 111-22-33",
+      "format_international": "+7 906 111-22-33",
+      "format_e164": "+79061112233",
+      "country_code": 7
+    },
+    "email_validation": {
+      "is_valid": false
+    },
+    "is_valid": false,
+    "timestamp": "2025-05-12T00:50:32.740704"
+  }
+]
